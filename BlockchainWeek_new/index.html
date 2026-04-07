@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IBF Blockchain Week 4.0 | April 6–10, 2026</title>
+<meta name="description" content="IBF Blockchain Week 4.0 — 5 days of immersive blockchain experiences. April 6-10, 2026. Powered by zkVerify & Glider Labs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Cursor -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- Particle Field -->
+<canvas id="particles"></canvas>
+
+<!-- Nav -->
+<nav id="nav">
+  <a href="#" class="nav-brand">
+    <img src="ibf-logo.png" alt="IBF" class="brand-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span class="brand-fallback" style="display:none">IBF</span>
+  </a>
+  <div class="nav-menu">
+    <a href="#about">About</a>
+    <a href="#timeline">Timeline</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#speakers">Speakers</a>
+    <a href="#sponsors">Sponsors</a>
+  </div>
+  <a href="https://lu.ma/YOUR-EVENT-LINK" target="_blank" class="nav-register">Register</a>
+</nav>
+
+<!-- ════════ HERO ════════ -->
+<section id="hero">
+  <div class="hero-grid-bg"></div>
+  <div class="hero-radial"></div>
+  <div class="hero-inner">
+    <div class="hero-chip">April 6 – 10, 2026 · Blockchain Event</div>
+    <div class="hero-logo-3d" id="heroLogo">
+      <img src="ibf-logo.png" alt="IBF Logo" class="hero-logo-img" onerror="this.style.display='none'">
+    </div>
+    <h1 class="hero-h1">
+      <span class="h1-line" id="h1a">IBF BLOCKCHAIN</span>
+      <span class="h1-line h1-accent" id="h1b">WEEK 4.0</span>
+    </h1>
+    <p class="hero-sub">Five days of workshops, hackathons, expert panels, and networking — shaping the future of Web3 together.</p>
+    <div class="hero-highlights">
+      <div class="highlight-pill"><span class="pill-dot green"></span>Free Refreshments Daily</div>
+      <div class="highlight-pill"><span class="pill-dot blue"></span>E-Certificates for All</div>
+      <div class="highlight-pill"><span class="pill-dot purple"></span>Open to Everyone</div>
+    </div>
+    <a href="https://lu.ma/YOUR-EVENT-LINK" target="_blank" class="btn-hero" id="register">
+      Register Now
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
+    <div class="hero-stats">
+      <div class="stat"><strong>5</strong><span>Days</span></div>
+      <div class="stat-sep"></div>
+      <div class="stat"><strong>20+</strong><span>Speakers</span></div>
+      <div class="stat-sep"></div>
+      <div class="stat"><strong>500+</strong><span>Attendees</span></div>
+      <div class="stat-sep"></div>
+      <div class="stat"><strong>₿</strong><span>Web3 Focus</span></div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ════════ ABOUT ════════ -->
+<section id="about" class="sec">
+  <div class="sec-label anim">01 — ABOUT THE EVENT</div>
+  <div class="sec-head anim">
+    <h2>What is <em>Blockchain Week?</em></h2>
+    <p>IBF Blockchain Week 4.0 is a five-day immersive experience bringing together developers, founders, investors, and enthusiasts to explore the frontiers of blockchain technology, decentralized finance, and the broader Web3 ecosystem.</p>
+  </div>
+  <div class="about-cards">
+    <article class="a-card clay anim" style="--i:1">
+      <div class="a-card-img"><span>Upload Image 1</span></div>
+      <div class="a-card-body">
+        <h3>Blockchain Workshops</h3>
+        <p>Hands-on sessions on smart contracts, DeFi protocols, and dApp development.</p>
+      </div>
+    </article>
+    <article class="a-card clay anim" style="--i:2">
+      <div class="a-card-img"><span>Upload Image 2</span></div>
+      <div class="a-card-body">
+        <h3>Hackathon</h3>
+        <p>48-hour build sprint with prizes, mentors, and real-world blockchain challenges.</p>
+      </div>
+    </article>
+    <article class="a-card clay anim" style="--i:3">
+      <div class="a-card-img"><span>Upload Image 3</span></div>
+      <div class="a-card-body">
+        <h3>Expert Panels</h3>
+        <p>Industry leaders share insights on crypto regulation, scaling, and Web3 innovation.</p>
+      </div>
+    </article>
+    <article class="a-card clay anim" style="--i:4">
+      <div class="a-card-img"><span>Upload Image 4</span></div>
+      <div class="a-card-body">
+        <h3>Networking Events</h3>
+        <p>Connect with founders, investors, and builders shaping the decentralized future.</p>
+      </div>
+    </article>
+    <article class="a-card clay anim" style="--i:5">
+      <div class="a-card-img"><span>Upload Image 5</span></div>
+      <div class="a-card-body">
+        <h3>zkVerify Sessions</h3>
+        <p>Deep-dive into zero-knowledge proofs and next-gen cryptographic verification.</p>
+      </div>
+    </article>
+    <article class="a-card clay anim" style="--i:6">
+      <div class="a-card-img"><span>Upload Image 6</span></div>
+      <div class="a-card-body">
+        <h3>Glider Labs Tech Talks</h3>
+        <p>Cutting-edge blockchain infrastructure, tooling, and developer experiences.</p>
+      </div>
+    </article>
+  </div>
+  <!-- Refreshments -->
+  <div class="refresh-bar clay anim">
+    <div class="refresh-item">🍔<span>Burgers</span></div>
+    <div class="refresh-item">🍕<span>Pizza</span></div>
+    <div class="refresh-item">🥟<span>Samosas</span></div>
+    <div class="refresh-item">☕<span>Coffee & Chai</span></div>
+    <div class="refresh-sep"></div>
+    <p class="refresh-note">Complimentary refreshments served every day of the event</p>
+  </div>
+</section>
+
+<!-- ════════ TIMELINE ════════ -->
+<section id="timeline" class="sec">
+  <div class="sec-label anim">02 — EVENT SCHEDULE</div>
+  <div class="sec-head anim">
+    <h2>Five Days. <em>Infinite Possibilities.</em></h2>
+    <p>Each day brings new experiences, knowledge, and opportunities.</p>
+  </div>
+  <div class="tl">
+    <div class="tl-track"></div>
+
+    <div class="tl-item anim" style="--i:1">
+      <div class="tl-marker"><span>01</span></div>
+      <div class="tl-content clay">
+        <div class="tl-date">April 6, 2026</div>
+        <h3>Grand Opening & Keynotes</h3>
+        <p>Inauguration ceremony, keynote addresses by industry leaders, and an overview of Blockchain Week 4.0 themes and goals.</p>
+        <div class="tl-tags">
+          <span class="tl-tag">Opening Ceremony</span>
+          <span class="tl-tag">Keynotes</span>
+          <span class="tl-tag">🍔 Burgers & Drinks</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tl-item anim" style="--i:2">
+      <div class="tl-marker"><span>02</span></div>
+      <div class="tl-content clay">
+        <div class="tl-date">April 7, 2026</div>
+        <h3>Workshops & Hands-on Labs</h3>
+        <p>Deep-dive workshops on smart contracts, DeFi mechanics, and zkVerify integration. Interactive coding sessions with expert mentors.</p>
+        <div class="tl-tags">
+          <span class="tl-tag">Workshops</span>
+          <span class="tl-tag">Coding Labs</span>
+          <span class="tl-tag">🍕 Pizza Party</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tl-item anim" style="--i:3">
+      <div class="tl-marker"><span>03</span></div>
+      <div class="tl-content clay">
+        <div class="tl-date">April 8, 2026</div>
+        <h3>Hackathon Kickoff</h3>
+        <p>48-hour hackathon begins! Build on zkVerify and Glider Labs tech stack. Mentoring and brainstorming sessions run throughout.</p>
+        <div class="tl-tags">
+          <span class="tl-tag">Hackathon</span>
+          <span class="tl-tag">Team Formation</span>
+          <span class="tl-tag">🥟 Samosas & Chai</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tl-item anim" style="--i:4">
+      <div class="tl-marker"><span>04</span></div>
+      <div class="tl-content clay">
+        <div class="tl-date">April 9, 2026</div>
+        <h3>Panel Discussions & Networking</h3>
+        <p>Expert panels on crypto regulation, the future of Web3, and enterprise blockchain adoption. Evening networking mixer.</p>
+        <div class="tl-tags">
+          <span class="tl-tag">Expert Panels</span>
+          <span class="tl-tag">Networking</span>
+          <span class="tl-tag">🍔 Gourmet Lunch</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tl-item anim" style="--i:5">
+      <div class="tl-marker"><span>05</span></div>
+      <div class="tl-content clay">
+        <div class="tl-date">April 10, 2026</div>
+        <h3>Demo Day & Closing Ceremony</h3>
+        <p>Hackathon project demos, prize distribution, closing keynote, and e-certificate ceremony for all attendees.</p>
+        <div class="tl-tags">
+          <span class="tl-tag">Demo Day</span>
+          <span class="tl-tag">Awards</span>
+          <span class="tl-tag">📜 Certificates</span>
+          <span class="tl-tag">🍕 Grand Feast</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ GALLERY ════════ -->
+<section id="gallery" class="sec sec-full">
+  <div class="sec-label anim">03 — PAST EVENTS</div>
+  <div class="sec-head anim">
+    <h2>Moments from <em>Previous Years</em></h2>
+    <p>A glimpse into the energy and excitement of past Blockchain Weeks.</p>
+  </div>
+  <div class="gal-track gal-left">
+    <div class="gal-item clay"><img src="gallery/GpFPpsbWQAA9Dsh.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/GpFQQzJW0AARFjF.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/GpFRBNKagAAGseV.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/Goki1r-WkAABiTi.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/G5ehc05bcAUXr-m.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/G4-XcrWacAEvjC7.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/GpFPpsbWQAA9Dsh.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/GpFQQzJW0AARFjF.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/GpFRBNKagAAGseV.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/Goki1r-WkAABiTi.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/G5ehc05bcAUXr-m.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/G4-XcrWacAEvjC7.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+  </div>
+  <div class="gal-track gal-right">
+    <div class="gal-item clay"><img src="gallery/GLPGKIaXwAA5ILc.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/GLPGNdXXoAEVRCf.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/F6UPrNAaAAAHZnt.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/F6UPviea8AAnX-U.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/Ft2v1V6WAAAIg7G.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/FtsOGWjWYAgQsJA.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/GLPGKIaXwAA5ILc.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/GLPGNdXXoAEVRCf.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/F6UPrNAaAAAHZnt.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/F6UPviea8AAnX-U.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/Ft2v1V6WAAAIg7G.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+    <div class="gal-item clay"><img src="gallery/FtsOGWjWYAgQsJA.jpeg" alt="IBF Blockchain Week Past Event" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- ════════ SPEAKERS ════════ -->
+<section id="speakers" class="sec">
+  <div class="sec-label anim">04 — SPEAKERS</div>
+  <div class="sec-head anim">
+    <h2>Meet the <em>Speakers</em></h2>
+    <p>Industry pioneers sharing insights on the future of blockchain and Web3.</p>
+  </div>
+  <div class="spk-grid">
+    <div class="spk-card clay anim" style="--i:1">
+      <div class="spk-photo"><img src="speakers/ShubhamShakti.jpeg" alt="Shubham Shakti"></div>
+      <h3>Shubham Shakti</h3>
+      <p>Speaker / IBF</p>
+      <a href="#" target="_blank" class="spk-li" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+      </a>
+    </div>
+    <div class="spk-card clay anim" style="--i:2">
+      <div class="spk-photo"><img src="speakers/HarshVardhanSingh.jpeg" alt="Harsh Vardhan Singh"></div>
+      <h3>Harsh Vardhan Singh</h3>
+      <p>Speaker / IBF</p>
+      <a href="#" target="_blank" class="spk-li" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+    </div>
+    <div class="spk-card clay anim" style="--i:3">
+      <div class="spk-photo"><img src="speakers/MohitBhat.jpeg" alt="Mohit Bhat"></div>
+      <h3>Mohit Bhat</h3>
+      <p>Speaker / IBF</p>
+      <a href="#" target="_blank" class="spk-li" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+    </div>
+    <div class="spk-card clay anim" style="--i:4">
+      <div class="spk-photo"><img src="speakers/KhushiPanwar.jpeg" alt="Khushi Panwar"></div>
+      <h3>Khushi Panwar</h3>
+      <p>Speaker / IBF</p>
+      <a href="#" target="_blank" class="spk-li" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ SPONSORS ════════ -->
+<section id="sponsors" class="sec">
+  <div class="sec-label anim">05 — OUR SPONSORS</div>
+  <div class="sec-head anim">
+    <h2>Powered by <em>Visionaries</em></h2>
+    <p>Blockchain Week 4.0 is made possible by our incredible partners.</p>
+  </div>
+  <div class="spon-grid">
+    <div class="spon-card clay anim" style="--i:1">
+      <div class="spon-badge">Title Sponsor</div>
+      <div class="spon-logo"><img src="sponsers/zkVerify.svg" alt="zkVerify Logo"></div>
+      <h3>zkVerify</h3>
+      <p>Leading zero-knowledge proof verification platform powering next-generation blockchain security and privacy solutions.</p>
+    </div>
+    <div class="spon-card clay anim" style="--i:2">
+      <div class="spon-badge">Co-Sponsor</div>
+      <div class="spon-logo"><img src="sponsers/GliderLabs.jpeg" alt="Glider Labs Logo"></div>
+      <h3>Glider Labs</h3>
+      <p>Cutting-edge blockchain infrastructure and developer tooling enabling seamless, scalable Web3 experiences.</p>
+    </div>
+  </div>
+  <div class="spon-thanks clay anim">
+    <h3>A sincere thank you to our sponsors</h3>
+    <p>IBF Blockchain Week 4.0 would not be possible without the generous support of <strong>zkVerify</strong> and <strong>Glider Labs</strong>. Their commitment to advancing blockchain technology and nurturing the developer community is what makes events like this a reality. We are deeply grateful for their partnership, technical resources, and shared vision for a decentralized future.</p>
+  </div>
+</section>
+
+<!-- ════════ CTA ════════ -->
+<section id="cta" class="sec">
+  <div class="cta-box clay anim">
+    <h2>Ready to be part of <em>the future?</em></h2>
+    <p>Five days of learning, building, and connecting. Free refreshments, e-certificates, and unforgettable experiences await.</p>
+    <a href="https://lu.ma/YOUR-EVENT-LINK" target="_blank" class="btn-cta">
+      Register Now — Free Entry
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- ════════ FOOTER ════════ -->
+<footer id="footer">
+  <div class="ft-top">
+    <div class="ft-brand">
+      <img src="ibf-logo.png" alt="IBF" class="ft-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <span class="ft-logo-fb" style="display:none">IBF</span>
+      <p>Indian Blockchain Forum</p>
+    </div>
+    <div class="ft-col">
+      <h4>Contact</h4>
+      <a href="mailto:">email@example.com</a>
+      <a href="tel:">+91 XXXXX XXXXX</a>
+      <span>Location, City, India</span>
+    </div>
+    <div class="ft-col">
+      <h4>Quick Links</h4>
+      <a href="#about">About</a>
+      <a href="#timeline">Schedule</a>
+      <a href="#speakers">Speakers</a>
+      <a href="#sponsors">Sponsors</a>
+    </div>
+    <div class="ft-col">
+      <h4>Follow IBF</h4>
+      <div class="ft-socials">
+        <a href="#" target="_blank" aria-label="Instagram" class="ft-soc">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+        <a href="#" target="_blank" aria-label="LinkedIn" class="ft-soc">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="#" target="_blank" aria-label="GitHub" class="ft-soc">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <span>© 2026 Indian Blockchain Forum. All rights reserved.</span>
+    <span>Powered by <strong>zkVerify</strong> & <strong>Glider Labs</strong></span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
